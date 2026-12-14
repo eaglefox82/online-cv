@@ -31,6 +31,8 @@ The NSW Group runs its major events (camps, the Review competition, Cadet of the
 
 As NSW Group Field Commissioner from 2012 to 2024, I was responsible for running the Group's field events, so I saw first-hand where the tools slowed people down. The digital changes came from that field work: fixing the problems I and other officers dealt with on the day.
 
+The main driver was people, not technology. Our biggest events ran on complex Excel workbooks, but few volunteers had the Excel skills to maintain them, so even small changes were hard to make and depended on one or two people. Moving to a web system means officers use simple screens, and changes go through a tested, repeatable process instead of someone editing formulas.
+
 **Before: the Group Review on a spreadsheet**
 
 The Review competition ran on a single Excel workbook. The 2015 version shows the scale:
