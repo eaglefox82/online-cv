@@ -27,6 +27,25 @@ The NSW Group runs its major events (camps, the Review competition, Cadet of the
 
 <section class="section" markdown="1">
 
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-lightbulb fa-stack-1x fa-inverse"></i></span>Why I built it</h2>
+
+As NSW Group Field Commissioner from 2012 to 2024, I was responsible for running the Group's field events, so I saw first-hand where the tools slowed people down. The digital changes came from that field work: fixing the problems I and other officers dealt with on the day.
+
+**Before: the Group Review on a spreadsheet**
+
+The Review competition ran on a single Excel workbook. The 2015 version shows the scale:
+
+- **44 sheets**, including 27 separate scoring sheets for drill, band, drum major, solos by instrument and age group, and on-the-march events
+- **About 18,800 formulas**, nearly 3,000 of them using `INDIRECT` or `OFFSET` lookups, plus 67 named ranges
+- Results cascading through field, solo, education and ball-games totals into a grand aggregate, where one broken reference could quietly change the placings
+- One file, maintained by a small number of people who understood how it worked, with uniform inspections repeated every time a member entered the field
+
+**After:** the Review now runs inside the Events Management System as a web-based solution, alongside the camps, Cadet of the Year and the Ceremonial Parade. With Membership ID Cards, members complete one uniform inspection for the day.
+
+</section>
+
+<section class="section" markdown="1">
+
 <h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-project-diagram fa-stack-1x fa-inverse"></i></span>The workflow</h2>
 
 One agent framework runs separate **role profiles**, each with its own instructions and context, so the profile that tests the work is not the one that wrote it.
