@@ -214,7 +214,7 @@ projects:
 
       - title: AI-Managed Home Lab
         link:
-        tagline: "I use AI agents to manage my self-hosted Proxmox server and the services running on it, hands-on, day-to-day experience operating AI agents against real systems."
+        tagline: "I use AI agents to manage my self-hosted Proxmox server and the services running on it. Hands-on, day-to-day experience operating AI agents against real systems."
 
 skills:
     title: Skills &amp; Proficiency
