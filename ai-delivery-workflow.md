@@ -129,7 +129,7 @@ The Events Management System now runs:
 
 - Group Training Camp
 - Group Recreation Camp
-- Group Review (moved off a desktop app and spreadsheets into the web app, a change I championed)
+- Group Review (moved off a desktop app and spreadsheets into the web app: I championed the change, and our Senior Developer did the migration)
 - Cadet of the Year
 - Group Ceremonial Parade
 
