@@ -212,9 +212,9 @@ projects:
         link:
         tagline: "A self-initiated web-based workforce allocation and dashboard tool (Laravel), built with my AI workflow to show how staff tracking kept in spreadsheets could move to a tested web app. Not an employer project."
 
-      - title: Self-hosted AI Operations Platform
-        link: "https://github.com/eaglefox82"
-        tagline: "A 12-agent autonomous assistant fleet on Proxmox: scheduled operations, messaging integrations, home automation, and memory pipelines — all on private hardware."
+      - title: AI-Managed Home Lab
+        link:
+        tagline: "I use AI agents to manage my self-hosted Proxmox server and the services running on it, hands-on, day-to-day experience operating AI agents against real systems."
 
 skills:
     title: Skills &amp; Proficiency
