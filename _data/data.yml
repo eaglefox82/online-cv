@@ -9,12 +9,12 @@ sidebar:
 
     # Profile information
     name: Brendan Fox
-    tagline: Senior Test Manager
+    tagline: Senior Test Manager · AI-Assisted Quality Engineering
     avatar: profile.png
 
     # Sidebar links
     email: fox82b@gmail.com
-    phone: 0405 365 213
+    phone:
     timezone: Australia/Sydney
     citizenship:
     website: https://github.com/eaglefox82
@@ -63,15 +63,21 @@ career-profile:
 
       What sets me apart is that I also build the tooling I advocate: Laravel
       and Python applications, and QA agent frameworks on LLMs that I design
-      and operate myself. I can talk architecture with developers, risk with
-      executives, and show a working artefact instead of a slide. Teams grow
-      with me — I have mentored testers, run hiring and onboarding, and built
-      capability rather than just consumed it.
+      and operate myself. Most recently I designed an AI-driven delivery
+      lifecycle (Hermes Agent) that builds and runs the Australian Air League
+      NSW Events Management System, with acceptance criteria, independent
+      testing and human approval gates applied to every change.
+      [Read the case study](ai-delivery-workflow/).
+
+      I can talk architecture with developers, risk with executives, and show
+      a working artefact instead of a slide. Teams grow with me — I have
+      mentored testers, run hiring and onboarding, and built capability
+      rather than just consumed it.
 
 experiences:
     title: Experiences
     info:
-      - role: Test Manager (Test Consultant)
+      - role: Test Manager
         time: 2016 - Present
         company: Planit, Sydney
         details: |
@@ -79,11 +85,25 @@ experiences:
           Test Engineer through Test Lead and Account Manager to Test
           Manager delivering client programs across financial services,
           utilities, and government.
-            - SA Water (2025–current), Test Manager — led testing across a multi-project program, aligning delivery across streams; oversaw SIT across multiple systems and integrations; uplifted business-user capability in Azure DevOps, improving UAT performance
-            - Non-bank finance provider (2024), Test Manager — end-to-end testing of a payment module within an asset-finance platform; managed offshore teams across multiple regions; delivered SIT and performance testing to release timelines; implemented a regression framework for ongoing platform stability; drove Zephyr Scale adoption; chaired defect triage across stakeholders and vendors
-            - Transport energy distributor (2023), Test Manager — SIT and performance testing for a fleet-card banking system implementation; coordinated testing across stakeholders and vendors; supported go-live as production release coordinator
-            - Sydney Water, program delivery — led testing across a multi-project program with a distributed team of up to 7 testers (onshore/offshore); oversaw SIT across multiple systems and integrations; collaborated with automation and performance teams
-            - Side-by-side with client delivery, built qa-copilot: a portable QA agent framework (Python) for LLM-assisted test-case generation, defect triage, and automation orchestration — designed for cloud, on-prem, and air-gapped client environments
+
+          - SA Water (2025–current), Test Manager — led testing across a multi-project program, aligning delivery across streams; oversaw SIT across multiple systems and integrations; uplifted business-user capability in Azure DevOps, improving UAT performance
+          - Non-bank finance provider (2024), Test Manager — end-to-end testing of a payment module within an asset-finance platform; managed offshore teams across multiple regions; delivered SIT and performance testing to release timelines; implemented a regression framework for ongoing platform stability; drove Zephyr Scale adoption; chaired defect triage across stakeholders and vendors
+          - Transport energy distributor (2023), Test Manager — SIT and performance testing for a fleet-card banking system implementation; coordinated testing across stakeholders and vendors; supported go-live as production release coordinator
+          - Sydney Water, program delivery — led testing across a multi-project program with a distributed team of up to 7 testers (onshore/offshore); oversaw SIT across multiple systems and integrations; collaborated with automation and performance teams
+          - Side-by-side with client delivery, built qa-copilot: a portable QA agent framework (Python) for LLM-assisted test-case generation, defect triage, and automation orchestration — designed for cloud, on-prem, and air-gapped client environments
+
+      - role: NSW Group Webmaster · Group Commissioner (Volunteer)
+        time: 1996 - Present
+        company: Australian Air League, NSW Group
+        details: |
+          Member since 1996, starting as a cadet. Now working behind the
+          scenes supporting state teams and events, and leading the Group's
+          digital transformation.
+
+          - NSW Group Webmaster (2026–present) — leading the digital transformation, including an AI-driven Events Management System now running the Group Training Camp, Recreation Camp, Review, Cadet of the Year and Ceremonial Parade (Swimming and Athletics Carnivals from 2027); tasked with opening The Ponds (Schofields) Squadron and re-opening Parramatta Squadron
+          - NSW Group Training Commissioner (2025)
+          - NSW Group Field Commissioner (2012–2024) — responsible for all field activities across NSW, from carnivals, parades and marching and band competitions to state camps, Duke of Edinburgh, and cadet and NCO leadership development; led a team of four; opened Edmondson Park Squadron in 2020
+          - Championed moving the Review competition off a desktop app and spreadsheets into a web-based solution, now part of the Events Management System
 
       - role: Senior Test Analyst / Test Lead
         time: 2011 - 2016
@@ -91,12 +111,13 @@ experiences:
         details: |
           Test Lead for Harvey Norman's in-house Point of Sale platform,
           supporting deployments across Australian and international stores.
-            - Led SIT testing across concurrent initiatives on business-critical retail systems
-            - Managed end-to-end regression cycles; designed tests across complex integrations — EFTPOS, credit and interest-free payment solutions, and EDIFACT supply-chain processes
-            - Built the "Play Pen" store-simulation environment so business users could validate promotions and system changes before release
-            - Championed Confluence for test documentation; introduced structured test-completion reporting for stakeholder transparency
-            - Developed VBScript automation for SIT environment maintenance, data refresh, and deployment
-            - Mentored junior testers and contributed to hiring and onboarding of new testing resources
+
+          - Led SIT testing across concurrent initiatives on business-critical retail systems
+          - Managed end-to-end regression cycles; designed tests across complex integrations — EFTPOS, credit and interest-free payment solutions, and EDIFACT supply-chain processes
+          - Built the "Play Pen" store-simulation environment so business users could validate promotions and system changes before release
+          - Championed Confluence for test documentation; introduced structured test-completion reporting for stakeholder transparency
+          - Developed VBScript automation for SIT environment maintenance, data refresh, and deployment
+          - Mentored junior testers and contributed to hiring and onboarding of new testing resources
 
       - role: Retail & Commercial Operations (early career)
         time: 2001 - 2011
@@ -161,6 +182,10 @@ projects:
       Software I have designed and built — end to end, in production or
       ready to run. Happy to show it working in a conversation.
     assignments:
+      - title: AI-Driven Delivery Lifecycle — AAL NSW Events Management System
+        link: "ai-delivery-workflow/"
+        tagline: "Hermes Agent with analyst, developer and tester profiles: one-line requests become issues with acceptance criteria, approved work is built and independently tested, and human gates sit before build and before release. Read the case study."
+
       - title: QA Copilot
         link: "https://github.com/eaglefox82"
         tagline: "Portable QA agent framework (Python) — LLM test-case generation, defect triage, automation orchestration; air-gap safe; one skill, four host surfaces (standalone, MCP, Gemini, M365 Copilot)."

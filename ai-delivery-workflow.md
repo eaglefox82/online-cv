@@ -1,0 +1,95 @@
+---
+layout: default
+title: AI-Driven Delivery Lifecycle — Case Study
+permalink: /ai-delivery-workflow/
+---
+
+<style>
+  .main-wrapper table { width: 100%; margin: 10px 0 15px; border-collapse: collapse; font-size: 14px; }
+  .main-wrapper th, .main-wrapper td { padding: 8px 10px; border-bottom: 1px solid #e8e8e8; vertical-align: top; text-align: left; }
+  .main-wrapper th { border-bottom: 2px solid #ccc; }
+</style>
+
+<section class="section summary-section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-robot fa-stack-1x fa-inverse"></i></span>Case Study: AI-Driven Delivery Lifecycle</h2>
+
+[&larr; Back to resume]({{ site.baseurl }}/)
+
+- **Context:** Australian Air League, NSW Group (volunteer cadet organisation)
+- **Product:** Events Management System (Laravel web app)
+- **My role:** Designed and run the delivery workflow; lead the Group's digital transformation
+
+The NSW Group runs its major events (camps, the Review competition, Cadet of the Year and the Ceremonial Parade) through a single Events Management System. I build and maintain it with an AI agent (Hermes Agent), but treat the AI the way a test manager treats any delivery team: clear requirements, independent verification, and controlled release.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-project-diagram fa-stack-1x fa-inverse"></i></span>The workflow</h2>
+
+One agent framework runs separate **role profiles**, each with its own instructions and context, so the profile that tests the work is not the one that wrote it.
+
+| # | Stage | Who | What happens |
+|---|-------|-----|--------------|
+| 1 | Request | Person | A one-line description of the change or feature |
+| 2 | Refinement | Analyst profile | Turns the request into an issue with **acceptance criteria**, reads the codebase to propose an approach, and asks **clarifying questions** |
+| 3 | Approval to build | Person | Nothing is built until a person says go |
+| 4 | Build | Developer profile | Implements the approved issue |
+| 5 | Verify | Tester profile | Writes and runs PHP-level tests **against the acceptance criteria** |
+| 6 | Release control | Person | Code goes to a pull request for human review before merge and deployment |
+
+Changes are prototyped on a separate test server before they go anywhere near production.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-shield-alt fa-stack-1x fa-inverse"></i></span>Controls that make it trustworthy</h2>
+
+- **Requirements first.** Every issue has acceptance criteria before any code is written, and the analyst profile's questions catch ambiguity early, where most defects start.
+- **Separation of duties.** Building and testing are done by different profiles, mirroring independent test teams.
+- **Two human gates.** People decide what gets built and what gets released; the agent does the effort.
+- **Environment management.** A dedicated test server for prototyping keeps experiments away from production.
+- **Standards as code.** A version-controlled rules file in the repository tells every profile how to work, so standards apply the same way every time.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-redo fa-stack-1x fa-inverse"></i></span>Example: turning a defect into a control</h2>
+
+- **Situation:** AI-built code missed one of our coding standards, and our Senior Developer flagged it in a review comment.
+- **Task:** Stop it happening again, not just fix the one instance.
+- **Action:** I had the agents record the standard, then write it into a rules file inside the repository that every profile reads before working.
+- **Result:** The standard is version-controlled and applied automatically. Review feedback now becomes a lasting control instead of a one-off fix.
+
+This is the same loop I run on client programs: defect, root cause, process improvement, prevention.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-calendar-check fa-stack-1x fa-inverse"></i></span>Outcomes</h2>
+
+The Events Management System now runs:
+
+- Group Training Camp
+- Group Recreation Camp
+- Group Review (moved off a desktop app and spreadsheets into the web app, a change I championed)
+- Cadet of the Year
+- Group Ceremonial Parade
+
+The Group Swimming and Athletics Carnivals come on board in 2027. Membership ID Cards with QR codes feed into the system for event check-in and uniform inspections.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-lock fa-stack-1x fa-inverse"></i></span>A note on data</h2>
+
+The application handles records for young members, so the code and data stay private. This page describes the process, not the system's contents. I'm happy to walk through the workflow in an interview.
+
+[&larr; Back to resume]({{ site.baseurl }}/)
+
+</section>
