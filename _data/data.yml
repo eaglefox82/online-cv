@@ -61,9 +61,9 @@ career-profile:
       quality practice around me — regression frameworks, tooling adoption,
       and defect governance across stakeholders and vendors.
 
-      What sets me apart is that I also build the tooling I advocate: Laravel
-      and Python applications, and QA agent frameworks on LLMs that I design
-      and operate myself. Most recently I designed an AI-driven delivery
+      What sets me apart is that I turn ideas into working tools by directing
+      AI agents, backed by junior-level development skills and a test
+      manager's discipline. Most recently I designed an AI-driven delivery
       lifecycle (Hermes Agent) and used it to build the Sports Carnival
       modules and extend the camp features of the Australian Air League NSW
       Events Management System, with acceptance criteria, independent testing
@@ -200,8 +200,8 @@ certifications:
 projects:
     title: Projects
     intro: >
-      Software I have designed and built — end to end, in production or
-      ready to run. Happy to show it working in a conversation.
+      Software I have designed and delivered, largely by directing AI agents,
+      in production or ready to run. Happy to show it working in a conversation.
     assignments:
       - title: AI-Driven Delivery Lifecycle — AAL NSW Events Management System
         link: "ai-delivery-workflow/"
@@ -213,7 +213,7 @@ projects:
 
       - title: Provenance Garage (CarVault)
         link: "https://github.com/eaglefox82"
-        tagline: "Production Laravel 12 application: auth, subscription tiers, PDF export, mobile-first PWA, AU privacy compliance. Solo-built end to end including CI and ops."
+        tagline: "Production Laravel 12 application: auth, subscription tiers, PDF export, mobile-first PWA, AU privacy compliance. Designed and delivered with AI agents under my direction, including CI and ops."
 
       - title: Staff Register
         link: "https://github.com/eaglefox82"
@@ -242,17 +242,17 @@ skills:
       - name: Azure DevOps / Zephyr Scale / Confluence
         level: 85%
 
-      - name: Laravel / PHP
-        level: 80%
+      - name: Laravel / PHP (junior level)
+        level: 40%
 
-      - name: Python
-        level: 80%
+      - name: Python (junior level)
+        level: 35%
 
-      - name: AI Agent & LLM Integration (MCP)
-        level: 75%
+      - name: AI Agent Workflows (Hermes Agent, MCP)
+        level: 80%
 
       - name: Docker & Kubernetes/Helm
-        level: 70%
+        level: 35%
 
       - name: SQL (MySQL / PostgreSQL / SQLite)
-        level: 75%
+        level: 50%
