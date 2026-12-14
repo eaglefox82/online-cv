@@ -106,6 +106,12 @@ Issue to deployment took two weeks, but almost all of that was the pull request 
 ![Dietary summary tiles in the Events Management System](../assets/images/dietary-dashboard.png)
 *Summary view only; attendee details are not shown.*
 
+**On site: prototype and fix during the event**
+
+The same speed works in the field. At camps I can sit with officers, prototype an idea on the spot and get their feedback straight away, and when a process problem appears, it can be corrected while the event is still running.
+
+At the recent Recreation Camp, check-in defaulted to printing a check-in slip. We don't have thermal printers at camp, so the print pop-up slowed every check-in down. I raised it with Hermes from my phone via Discord, asking for a yes/no setting in camp setup to turn check-in slip printing on or off. The change went through the workflow and was deployed that night, **before check-ins had finished**.
+
 </section>
 
 <section class="section" markdown="1">
