@@ -207,9 +207,6 @@ projects:
         tagline: "Hermes Agent with analyst, developer and tester profiles: one-line requests become issues with acceptance criteria, approved work is built and independently tested, and human gates sit before build and before release. Enables rapid prototyping for senior leadership approval. Read the case study."
 
 
-      - title: Provenance Garage (CarVault)
-        link: "https://github.com/eaglefox82"
-        tagline: "Production Laravel 12 application: auth, subscription tiers, PDF export, mobile-first PWA, AU privacy compliance. Designed and delivered with AI agents under my direction, including CI and ops."
 
       - title: Staff Register
         link: "https://github.com/eaglefox82"
