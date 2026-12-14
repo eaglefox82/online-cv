@@ -185,7 +185,7 @@ certifications:
           details: |
             Risk-based test planning scaled to release cadence: what to test,
             how deeply, and when "good enough" is defensible to a board.
-        - name: Runnable Artefacts over Slide Decks
+        - name: Show, Don't Just Propose
           start:
           end:
           organization: Practice
@@ -193,8 +193,11 @@ certifications:
           credentialurl:
           credentialname:
           details: |
-            Prototypes in the client's stack, in the room, working. If it
-            can't be demoed, it doesn't get pitched.
+            Where the setting allows, I bring a working prototype rather than a
+            proposal: the Air League dietary dashboard was built overnight and
+            approved at the next meeting. In government and regulated client
+            environments, I work within established governance and change
+            processes.
 
 projects:
     title: Projects
