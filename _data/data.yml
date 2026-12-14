@@ -64,9 +64,10 @@ career-profile:
       What sets me apart is that I also build the tooling I advocate: Laravel
       and Python applications, and QA agent frameworks on LLMs that I design
       and operate myself. Most recently I designed an AI-driven delivery
-      lifecycle (Hermes Agent) that builds and runs the Australian Air League
-      NSW Events Management System, with acceptance criteria, independent
-      testing and human approval gates applied to every change.
+      lifecycle (Hermes Agent) and used it to build the Sports Carnival
+      modules and extend the camp features of the Australian Air League NSW
+      Events Management System, with acceptance criteria, independent testing
+      and human approval gates applied to every change.
       [Read the case study](ai-delivery-workflow/).
 
       I can talk architecture with developers, risk with executives, and show
@@ -81,7 +82,7 @@ featured:
     link: ai-delivery-workflow/
     button: Read the full case study
     summary: |
-      Thirteen years running NSW field events showed me where our tools held people back. Events like the Group Review and Swimming Carnival ran on 40-plus-sheet spreadsheets with more than 18,000 formulas, and few volunteers had the Excel skills to change them. To fix it, I applied test-management discipline to AI-driven delivery, using Hermes Agent with separate analyst, developer and tester profiles.
+      Thirteen years running NSW field events showed me where our tools held people back. Events like the Group Review and Swimming Carnival ran on 40-plus-sheet spreadsheets with more than 18,000 formulas, and few volunteers had the Excel skills to change them. On a Laravel foundation built by our Senior Developer, I used an AI-driven workflow (Hermes Agent, with separate analyst, developer and tester profiles) to build the Sports Carnival modules and extend the camps, applying test-management discipline to every change.
 
       - **Requirements first:** one-line requests become GitHub issues with acceptance criteria and clarifying questions
       - **Independent verification:** approved work is tested against those criteria by a separate tester profile
@@ -115,7 +116,7 @@ experiences:
           scenes supporting state teams and events, and leading the Group's
           digital transformation.
 
-          - NSW Group Webmaster (2022–present) — leading the digital transformation, including an AI-driven Events Management System now running the Group Training Camp, Recreation Camp, Review, Cadet of the Year and Ceremonial Parade (Swimming and Athletics Carnivals from 2027); tasked with opening The Ponds (Schofields) Squadron and re-opening Parramatta Squadron
+          - NSW Group Webmaster (2022–present) — leading the digital transformation, including the Events Management System (Laravel foundation by our Senior Developer; I built the Sports Carnival modules and extended the camps using an AI-driven workflow), now running the Group Training Camp, Recreation Camp, Review, Cadet of the Year and Ceremonial Parade (Swimming and Athletics Carnivals from 2027); tasked with opening The Ponds (Schofields) Squadron and re-opening Parramatta Squadron
           - NSW Group Training Commissioner (2025)
           - NSW Group Field Commissioner (2012–2024) — responsible for all field activities across NSW, from carnivals, parades and marching and band competitions to state camps, Duke of Edinburgh, and cadet and NCO leadership development; led a team of four; opened Edmondson Park Squadron in 2020
           - Championed moving the Review competition off a desktop app and spreadsheets into a web-based solution, now part of the Events Management System

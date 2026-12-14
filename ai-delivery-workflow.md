@@ -19,9 +19,10 @@ permalink: /ai-delivery-workflow/
 
 - **Context:** Australian Air League, NSW Group (volunteer cadet organisation)
 - **Product:** Events Management System (Laravel web app)
-- **My role:** Designed and run the delivery workflow; lead the Group's digital transformation
+- **My role:** Designed and run the AI delivery workflow; used it to build the Sports Carnival modules and extend the camp features; lead the Group's digital transformation
+- **Foundation:** The Laravel application framework was put in place by our Senior Developer
 
-The NSW Group runs its major events (camps, the Review competition, Cadet of the Year and the Ceremonial Parade) through a single Events Management System. I build and maintain it with an AI agent (Hermes Agent), but treat the AI the way a test manager treats any delivery team: clear requirements, independent verification, and controlled release.
+The NSW Group runs its major events (camps, the Review competition, Cadet of the Year and the Ceremonial Parade) through a single Events Management System. Our Senior Developer set up the Laravel framework. I extend it using an AI agent (Hermes Agent), building the Sports Carnival modules and updating the camps, and I treat the AI the way a test manager treats any delivery team: clear requirements, independent verification, and controlled release.
 
 </section>
 
@@ -132,7 +133,7 @@ The Events Management System now runs:
 - Cadet of the Year
 - Group Ceremonial Parade
 
-The Group Swimming and Athletics Carnivals come on board in 2027. Membership ID Cards with QR codes feed into the system for event check-in and uniform inspections.
+The Sports Carnival modules (Swimming and Athletics), which I built with the AI workflow, come into use in 2027. Membership ID Cards with QR codes feed into the system for event check-in and uniform inspections.
 
 </section>
 
