@@ -131,21 +131,26 @@ experiences:
 education:
     title: Certifications
     info:
-      - degree: ISTQB Advanced Level Test Manager
-        university: ISTQB
+      - degree: ISTQB Advanced Test Manager
+        university: International Software Quality Institute
         time: 2018
         details: |
           Advanced-level test management certification.
-      - degree: ISTQB Advanced Level Test Analyst
-        university: ISTQB
-        time: 2017
-        details: |
-          Advanced-level test analysis certification.
-      - degree: Certified Agile Essentials
-        university: ISTQB
-        time: 2017
+      - degree: ISTQB Certified Agile Essentials Foundation
+        university: International Software Quality Institute
+        time: 2018
         details: |
           Agile testing extensions.
+      - degree: ISTQB Advanced Test Analyst
+        university: Australia and New Zealand Testing Board
+        time: 2013
+        details: |
+          Advanced-level test analysis certification.
+      - degree: ISTQB Foundation Certification
+        university: Australia and New Zealand Testing Board
+        time: 2011
+        details: |
+          Foundation-level software testing certification.
       - degree: Microsoft Dynamics 365 Sales — Essential Training
         university: Microsoft
         time:
