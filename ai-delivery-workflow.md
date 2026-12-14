@@ -42,6 +42,16 @@ The Review competition ran on a single Excel workbook. The 2015 version shows th
 
 **After:** the Review now runs inside the Events Management System as a web-based solution, alongside the camps, Cadet of the Year and the Ceremonial Parade. With Membership ID Cards, members complete one uniform inspection for the day.
 
+**Next: the Swimming Carnival**
+
+The Swimming Carnival followed the same pattern. The 2020 workbook has:
+
+- **49 sheets**, 44 of them near-identical copies, one per race event
+- **About 18,500 formulas**, mostly the same logic repeated on every event sheet, so a fix had to be made 44 times
+- A leftover "Summary (old)" sheet still in the file, showing how hard it was to change safely
+
+The Swimming Carnival and the Athletics Carnival move into the Events Management System in 2027, replacing one workbook per event with one tested system.
+
 </section>
 
 <section class="section" markdown="1">

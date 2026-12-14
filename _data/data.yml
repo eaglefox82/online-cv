@@ -81,7 +81,7 @@ featured:
     link: ai-delivery-workflow/
     button: Read the full case study
     summary: |
-      Thirteen years running NSW field events showed me where our tools slowed people down, such as a 44-sheet, 18,000-formula spreadsheet behind the Group Review. To fix it, I applied test-management discipline to AI-driven delivery, using Hermes Agent with separate analyst, developer and tester profiles.
+      Thirteen years running NSW field events showed me where our tools slowed people down, such as the Group Review and Swimming Carnival, each run on a 40-plus-sheet spreadsheet with more than 18,000 formulas. To fix it, I applied test-management discipline to AI-driven delivery, using Hermes Agent with separate analyst, developer and tester profiles.
 
       - **Requirements first:** one-line requests become GitHub issues with acceptance criteria and clarifying questions
       - **Independent verification:** approved work is tested against those criteria by a separate tester profile
