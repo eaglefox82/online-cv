@@ -106,7 +106,6 @@ experiences:
           - Non-bank finance provider (2024), Test Manager — end-to-end testing of a payment module within an asset-finance platform; managed offshore teams across multiple regions; delivered SIT and performance testing to release timelines; implemented a regression framework for ongoing platform stability; drove Zephyr Scale adoption; chaired defect triage across stakeholders and vendors
           - Transport energy distributor (2023), Test Manager — SIT and performance testing for a fleet-card banking system implementation; coordinated testing across stakeholders and vendors; supported go-live as production release coordinator
           - Sydney Water, program delivery — led testing across a multi-project program with a distributed team of up to 7 testers (onshore/offshore); oversaw SIT across multiple systems and integrations; collaborated with automation and performance teams
-          - Side-by-side with client delivery, built qa-copilot: a portable QA agent framework (Python) for LLM-assisted test-case generation, defect triage, and automation orchestration — designed for cloud, on-prem, and air-gapped client environments
 
       - role: NSW Group Webmaster · Group Commissioner (Volunteer)
         time: 1996 - Present
@@ -207,9 +206,6 @@ projects:
         link: "ai-delivery-workflow/"
         tagline: "Hermes Agent with analyst, developer and tester profiles: one-line requests become issues with acceptance criteria, approved work is built and independently tested, and human gates sit before build and before release. Enables rapid prototyping for senior leadership approval. Read the case study."
 
-      - title: QA Copilot
-        link: "https://github.com/eaglefox82"
-        tagline: "Portable QA agent framework (Python) — LLM test-case generation, defect triage, automation orchestration; air-gap safe; one skill, four host surfaces (standalone, MCP, Gemini, M365 Copilot)."
 
       - title: Provenance Garage (CarVault)
         link: "https://github.com/eaglefox82"
