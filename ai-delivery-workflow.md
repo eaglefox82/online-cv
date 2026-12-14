@@ -110,7 +110,7 @@ Issue to deployment took two weeks, but almost all of that was the pull request 
 
 The same speed works in the field. At camps I can sit with officers, prototype an idea on the spot and get their feedback straight away, and when a process problem appears, it can be corrected while the event is still running.
 
-At the recent Recreation Camp, with 110 people to check in, the system defaulted to printing a check-in slip for each one. We don't have thermal printers at camp, so the print pop-up slowed every check-in down. I raised it with Hermes from my phone via Discord, asking for a yes/no setting in camp setup to turn check-in slip printing on or off. The change went through the workflow and was deployed that night, **before check-ins had finished**.
+At the recent Recreation Camp, with 110 people to check in, the system defaulted to printing a check-in slip for each one. We don't have thermal printers at camp, so the print pop-up slowed every check-in down. I raised it with Hermes from my phone via Discord, asking for a yes/no setting in camp setup to turn check-in slip printing on or off. The change went through the full workflow with no shortcuts: our Senior Developer, on standby during check-in, reviewed the pull request, and it was deployed that night, **before check-ins had finished**. Speed came from the workflow, not from skipping the gates.
 
 </section>
 
