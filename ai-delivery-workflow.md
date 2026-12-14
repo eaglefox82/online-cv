@@ -64,7 +64,7 @@ Because a one-line request can become a working, tested feature quickly, I can s
 
 **Example: camp dietary requirements**
 
-During a phone call, the Group Executive Commissioner, who was also buying the food for an upcoming camp, mentioned that the dietary list was hard to read. While we were still talking, I had Hermes turn his feedback into a GitHub issue, then told it to build. We refined the result overnight, and he approved it the next time we met.
+During a phone call, the Group Executive Commissioner, who was also buying the food for an upcoming camp, mentioned that the dietary list was hard to read. I gave his feedback to Hermes, which turned it into a GitHub issue, then told it to build. We refined the result overnight, and he approved it the next time we met.
 
 Issue to deployment took two weeks, but almost all of that was the pull request waiting for final sign-off from the person who asked for the change. The build was fast; the human approval gate held, exactly as designed.
 
