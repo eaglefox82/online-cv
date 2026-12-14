@@ -8,6 +8,7 @@ permalink: /ai-delivery-workflow/
   .main-wrapper table { width: 100%; margin: 10px 0 15px; border-collapse: collapse; font-size: 14px; }
   .main-wrapper th, .main-wrapper td { padding: 8px 10px; border-bottom: 1px solid #e8e8e8; vertical-align: top; text-align: left; }
   .main-wrapper th { border-bottom: 2px solid #ccc; }
+  .main-wrapper img { max-width: 100%; height: auto; border: 1px solid #e8e8e8; margin: 10px 0 4px; }
 </style>
 
 <section class="section summary-section" markdown="1">
@@ -52,6 +53,22 @@ Changes are prototyped on a separate test server before they go anywhere near pr
 - **Two human gates.** People decide what gets built and what gets released; the agent does the effort.
 - **Environment management.** A dedicated test server for prototyping keeps experiments away from production.
 - **Standards as code.** A version-controlled rules file in the repository tells every profile how to work, so standards apply the same way every time.
+
+</section>
+
+<section class="section" markdown="1">
+
+<h2 class="section-title"><span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-bolt fa-stack-1x fa-inverse"></i></span>Rapid prototyping for leadership approval</h2>
+
+Because a one-line request can become a working, tested feature quickly, I can show senior leadership a real prototype on the test server instead of describing an idea. Decisions are made on something they can click through, and approved changes go straight into the normal build-and-release flow.
+
+**Example: camp dietary requirements**
+
+- **Before:** a single flat list of attendees and their dietary notes.
+- **After:** summary tiles that count each dietary category (no requirements, vegetarian, halal, no beef, no pork, food allergy and more), with a table of attendees under each category. Categories are detected automatically from dietary notes, and an officer can set one explicitly to override it. Food allergies are highlighted so catering teams can't miss them.
+
+![Dietary summary tiles in the Events Management System](../assets/images/dietary-dashboard.png)
+*Summary view only; attendee details are not shown.*
 
 </section>
 

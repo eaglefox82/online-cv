@@ -184,7 +184,7 @@ projects:
     assignments:
       - title: AI-Driven Delivery Lifecycle — AAL NSW Events Management System
         link: "ai-delivery-workflow/"
-        tagline: "Hermes Agent with analyst, developer and tester profiles: one-line requests become issues with acceptance criteria, approved work is built and independently tested, and human gates sit before build and before release. Read the case study."
+        tagline: "Hermes Agent with analyst, developer and tester profiles: one-line requests become issues with acceptance criteria, approved work is built and independently tested, and human gates sit before build and before release. Enables rapid prototyping for senior leadership approval. Read the case study."
 
       - title: QA Copilot
         link: "https://github.com/eaglefox82"
