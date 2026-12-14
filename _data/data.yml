@@ -74,6 +74,21 @@ career-profile:
       mentored testers, run hiring and onboarding, and built capability
       rather than just consumed it.
 
+featured:
+    title: Featured Case Study
+    headline: AI-Driven Delivery Lifecycle
+    subtitle: Australian Air League NSW Group · Events Management System (Laravel)
+    link: ai-delivery-workflow/
+    button: Read the full case study
+    summary: |
+      I applied test-management discipline to AI-driven delivery, using Hermes Agent with separate analyst, developer and tester profiles.
+
+      - **Requirements first:** one-line requests become GitHub issues with acceptance criteria and clarifying questions
+      - **Independent verification:** approved work is tested against those criteria by a separate tester profile
+      - **Two human gates:** before build, and before merge and deployment
+      - **Rapid prototyping for leadership:** a dietary dashboard requested by the Group Executive Commissioner was built and refined overnight, then approved at the next meeting
+      - **In production:** runs the Group Training Camp, Recreation Camp, Review, Cadet of the Year and Ceremonial Parade, with the Swimming and Athletics Carnivals from 2027
+
 experiences:
     title: Experiences
     info:

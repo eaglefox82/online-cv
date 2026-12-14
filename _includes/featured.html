@@ -1,0 +1,27 @@
+{% assign featured = site.data.data.featured %}
+{% if featured %}
+<section class="section featured-section">
+  <style>
+    .featured-box { border-left: 4px solid #6c8a99; background: #f5f8fa; padding: 18px 22px; border-radius: 4px; }
+    .featured-box h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; }
+    .featured-box .featured-sub { color: #6c8a99; margin-bottom: 10px; }
+    .featured-box ul { padding-left: 20px; margin-bottom: 14px; }
+    .featured-box li { margin-bottom: 4px; }
+    .featured-btn { display: inline-block; padding: 8px 16px; background: #3d5560; color: #fff !important; border-radius: 4px; text-decoration: none !important; font-weight: 600; }
+    .featured-btn:hover { background: #2c3e46; }
+  </style>
+  <h2 class="section-title">
+    <span class="fa-stack fa-xs">
+      <i class="fas fa-circle fa-stack-2x"></i>
+      <i class="fas fa-star fa-stack-1x fa-inverse"></i>
+    </span>
+    {{ featured.title }}
+  </h2>
+  <div class="featured-box">
+    <h3>{{ featured.headline }}</h3>
+    <div class="featured-sub">{{ featured.subtitle }}</div>
+    {{ featured.summary | markdownify }}
+    <a class="featured-btn" href="{{ site.baseurl }}/{{ featured.link }}">{{ featured.button }} &rarr;</a>
+  </div>
+</section>
+{% endif %}
