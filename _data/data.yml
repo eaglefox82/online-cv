@@ -210,7 +210,7 @@ projects:
 
       - title: Staff Register (proof of concept, in progress)
         link:
-        tagline: "A web-based workforce allocation and dashboard tool (Laravel) I'm building for my current employer, to move staff tracking off spreadsheets. Built using the same AI-driven workflow."
+        tagline: "A web-based workforce allocation and dashboard tool (Laravel) I'm building for my current employer, to move staff tracking off spreadsheets."
 
       - title: Self-hosted AI Operations Platform
         link: "https://github.com/eaglefox82"
